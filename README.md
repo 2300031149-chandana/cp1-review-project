@@ -214,6 +214,6 @@ Full OpenAPI spec: [http://localhost:8000/docs](http://localhost:8000/docs)
 
 ## Authors
 
-**Team DEAI-09** — AegisLake™ Capstone Project  
+**Team C2C-135** — Capstone Project  
 *Production-grade implementation | Python 3.11+ | FastAPI | DuckDB | PyArrow | MySQL 8.0*
 
