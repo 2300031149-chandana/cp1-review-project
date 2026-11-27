@@ -1,4 +1,4 @@
-README.md
+
 **Team ID:C2C-135 | USECASE:DEAI-09** | *Autonomous Incremental Ingestion via a 7-State Deterministic Finite State Machine for Mitigating Silent Watermark Stalls in Lakehouses*
 
 ---
